@@ -3,7 +3,7 @@ Antony Musembi
  J77-11326-2024
  A PROGRAM TO COMPUTE fitness level
  */
-234
+
 public class FitnessApp {
 
     public static String getFitnessLevel(int steps) {
@@ -26,4 +26,5 @@ public class FitnessApp {
         System.out.println("Your fitness level: " + level);
         scanner.close();
     }
+
 }
